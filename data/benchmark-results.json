@@ -1,0 +1,351 @@
+{
+  "development": {
+    "naive": {
+      "pages": 6,
+      "exact_pages": 3,
+      "aligned_outcomes": 18,
+      "correct_outcomes": 12,
+      "false_passes": 5,
+      "false_fails": 1,
+      "errors": [
+        {
+          "id": "dev_empty",
+          "expected": [
+            "FAIL",
+            "FAIL",
+            "FAIL"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        {
+          "id": "dev_hidden",
+          "expected": [
+            "PASS",
+            "PASS",
+            "INAPPLICABLE"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        {
+          "id": "dev_script",
+          "expected": [
+            "NEEDS MANUAL",
+            "NEEDS MANUAL",
+            "NEEDS MANUAL"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "PASS"
+          ]
+        }
+      ],
+      "elapsed_ms": 0.301
+    },
+    "scoped": {
+      "pages": 6,
+      "exact_pages": 6,
+      "aligned_outcomes": 18,
+      "correct_outcomes": 18,
+      "manual_outcomes": 3,
+      "errors": [],
+      "elapsed_ms": 1.932
+    }
+  },
+  "holdout": {
+    "naive": {
+      "pages": 21,
+      "exact_pages": 1,
+      "aligned_outcomes": 66,
+      "correct_outcomes": 38,
+      "false_passes": 17,
+      "false_fails": 10,
+      "errors": [
+        {
+          "id": "test_comment_traps",
+          "expected": [
+            "FAIL",
+            "FAIL",
+            "INAPPLICABLE"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "PASS"
+          ]
+        },
+        {
+          "id": "test_svg_title",
+          "expected": [
+            "PASS",
+            "FAIL",
+            "INAPPLICABLE"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "INAPPLICABLE"
+          ]
+        },
+        {
+          "id": "test_first_title",
+          "expected": [
+            "PASS",
+            "FAIL",
+            "INAPPLICABLE"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "INAPPLICABLE"
+          ]
+        },
+        {
+          "id": "test_nbsp_title",
+          "expected": [
+            "PASS",
+            "FAIL",
+            "INAPPLICABLE"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "INAPPLICABLE"
+          ]
+        },
+        {
+          "id": "test_decoration_role",
+          "expected": [
+            "PASS",
+            "PASS",
+            "PASS"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        {
+          "id": "test_aria_label",
+          "expected": [
+            "PASS",
+            "PASS",
+            "PASS"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        {
+          "id": "test_ref_label",
+          "expected": [
+            "PASS",
+            "PASS",
+            "PASS"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        {
+          "id": "test_ref_duplicate",
+          "expected": [
+            "PASS",
+            "PASS",
+            "NEEDS MANUAL"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "PASS"
+          ]
+        },
+        {
+          "id": "test_ref_nested",
+          "expected": [
+            "PASS",
+            "PASS",
+            "NEEDS MANUAL"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        {
+          "id": "test_focus_hidden",
+          "expected": [
+            "PASS",
+            "PASS",
+            "NEEDS MANUAL"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "PASS"
+          ]
+        },
+        {
+          "id": "test_hidden_inherited",
+          "expected": [
+            "PASS",
+            "PASS",
+            "INAPPLICABLE"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        {
+          "id": "test_css",
+          "expected": [
+            "PASS",
+            "PASS",
+            "NEEDS MANUAL"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        {
+          "id": "test_template",
+          "expected": [
+            "PASS",
+            "FAIL",
+            "INAPPLICABLE"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "FAIL"
+          ]
+        },
+        {
+          "id": "test_textarea",
+          "expected": [
+            "PASS",
+            "PASS",
+            "INAPPLICABLE"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "PASS"
+          ]
+        },
+        {
+          "id": "test_implicit",
+          "expected": [
+            "NEEDS MANUAL",
+            "NEEDS MANUAL",
+            "NEEDS MANUAL"
+          ],
+          "predicted": [
+            "FAIL",
+            "PASS",
+            "PASS"
+          ]
+        },
+        {
+          "id": "test_bad_nesting",
+          "expected": [
+            "NEEDS MANUAL",
+            "NEEDS MANUAL",
+            "NEEDS MANUAL"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "PASS"
+          ]
+        },
+        {
+          "id": "test_image_role_other",
+          "expected": [
+            "PASS",
+            "PASS",
+            "NEEDS MANUAL"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "INAPPLICABLE"
+          ]
+        },
+        {
+          "id": "test_alt_whitespace",
+          "expected": [
+            "PASS",
+            "PASS",
+            "NEEDS MANUAL"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "PASS"
+          ]
+        },
+        {
+          "id": "test_data_alt",
+          "expected": [
+            "PASS",
+            "PASS",
+            "FAIL"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "PASS"
+          ]
+        },
+        {
+          "id": "test_mixed",
+          "expected": [
+            "PASS",
+            "PASS",
+            "PASS",
+            "FAIL",
+            "INAPPLICABLE",
+            "NEEDS MANUAL"
+          ],
+          "predicted": [
+            "PASS",
+            "PASS",
+            "PASS",
+            "FAIL",
+            "FAIL",
+            "FAIL"
+          ]
+        }
+      ],
+      "elapsed_ms": 0.173
+    },
+    "scoped": {
+      "pages": 21,
+      "exact_pages": 21,
+      "aligned_outcomes": 66,
+      "correct_outcomes": 66,
+      "manual_outcomes": 13,
+      "errors": [],
+      "elapsed_ms": 3.815
+    }
+  }
+}
